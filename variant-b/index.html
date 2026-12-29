@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cofferia — кофе в ритме города | Меню, две кофейни в Ростове-на-Дону</title>
+  <meta name="description" content="Cofferia — городская кофейня в Ростове-на-Дону. 50 позиций меню: кофе, рафы, холодные напитки, чай, завтраки и десерты. Два адреса: Университетский пер., 123 и ул. Мечникова, 128.">
+  <meta name="theme-color" content="#0f0d0b">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api-maps.yandex.ru">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Cofferia — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" focusable="false">
+            <rect width="36" height="36" rx="10" fill="#f2a43a"/>
+            <path d="M23.5 12.5a8 8 0 1 0 0 11" fill="none" stroke="#0f0d0b" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo__text">Cofferia</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#formats">Форматы</a>
+        <a href="#menu">Меню</a>
+        <a href="#locations">Кофейни</a>
+      </nav>
+
+      <a class="btn btn--amber btn--small header__cta" href="#menu">Смотреть меню</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+      <a href="#formats">Форматы</a>
+      <a href="#menu">Меню</a>
+      <a href="#locations">Кофейни</a>
+      <a class="btn btn--amber" href="#menu">Смотреть меню</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="hero__label"><span aria-hidden="true"></span>Кофейня в Ростове-на-Дону</p>
+          <h1 id="hero-title">Кофе<br>в ритме<br><span class="hero__outline">города</span></h1>
+          <p class="hero__lead">50 позиций: от эспрессо до десертов. Две кофейни в Ростове-на-Дону — выбирайте свою.</p>
+          <div class="hero__actions">
+            <a class="btn btn--amber" href="#menu">
+              Выбрать напиток
+              <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 15 15 5M7 5h8v8"/></svg>
+            </a>
+            <a class="btn btn--line" href="#locations">Две кофейни</a>
+          </div>
+          <dl class="hero__meta" aria-label="Коротко о Cofferia">
+            <div><dt>50</dt><dd>позиций</dd></div>
+            <div><dt>9</dt><dd>категорий</dd></div>
+            <div><dt>2</dt><dd>адреса</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__frame">
+            <img src="../assets/images/b-hero.jpg" width="1400" height="2100" alt="Молоко вливается в высокий стакан с холодным кофе на тёмном фоне" fetchpriority="high">
+          </div>
+          <div class="hero__badge" aria-hidden="true"><strong>50</strong><span>позиций<br>в меню</span></div>
+          <p class="hero__vertical" aria-hidden="true">Cofferia · Rostov-on-Don · Cofferia</p>
+        </div>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="container ticker__row">
+          <span>Эспрессо</span><i>✦</i>
+          <span>Капучино</span><i>✦</i>
+          <span>Рафы</span><i>✦</i>
+          <span>Бамбл</span><i>✦</i>
+          <span>Чай</span><i>✦</i>
+          <span>Завтраки</span><i>✦</i>
+          <span>Десерты</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="formats section" id="formats" aria-labelledby="formats-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="label">01 / Форматы</p>
+            <h2 id="formats-title">Выбери <span>свой формат</span></h2>
+          </div>
+          <p class="section-head__text">Нажмите на плитку — меню сразу откроется на нужной категории.</p>
+        </div>
+
+        <div class="formats__grid">
+          <a class="format-card format-card--milk" href="#menu" data-category="milk">
+            <span class="format-card__num">07</span>
+            <span class="format-card__arrow" aria-hidden="true"><svg viewBox="0 0 20 20" focusable="false"><path d="M5 15 15 5M7 5h8v8"/></svg></span>
+            <span class="format-card__body">
+              <span class="format-card__name">С молоком</span>
+              <span class="format-card__desc">Капучино, латте, флэт уайт, мокачино</span>
+            </span>
+          </a>
+
+          <a class="format-card format-card--cold format-card--image" href="#menu" data-category="cold">
+            <img src="../assets/images/b-bumble.jpg" width="1000" height="1500" alt="" loading="lazy">
+            <span class="format-card__num">03</span>
+            <span class="format-card__arrow" aria-hidden="true"><svg viewBox="0 0 20 20" focusable="false"><path d="M5 15 15 5M7 5h8v8"/></svg></span>
+            <span class="format-card__body">
+              <span class="format-card__name">Холодные</span>
+              <span class="format-card__desc">Бамбл, эспрессо-тоник, фраппе</span>
+            </span>
+          </a>
+
+          <a class="format-card format-card--black" href="#menu" data-category="black">
+            <span class="format-card__num">05</span>
+            <span class="format-card__arrow" aria-hidden="true"><svg viewBox="0 0 20 20" focusable="false"><path d="M5 15 15 5M7 5h8v8"/></svg></span>
+            <span class="format-card__body">
+              <span class="format-card__name">Чёрный кофе</span>
+              <span class="format-card__desc">Эспрессо, лунго, американо</span>
+            </span>
+          </a>
+
+          <a class="format-card format-card--tea" href="#menu" data-category="tea">
+            <span class="format-card__num">08</span>
+            <span class="format-card__arrow" aria-hidden="true"><svg viewBox="0 0 20 20" focusable="false"><path d="M5 15 15 5M7 5h8v8"/></svg></span>
+            <span class="format-card__body">
+              <span class="format-card__name">Чай</span>
+              <span class="format-card__desc">Классика и пуэр</span>
+            </span>
+          </a>
+
+          <a class="format-card format-card--breakfast" href="#menu" data-category="breakfast">
+            <span class="format-card__num">02</span>
+            <span class="format-card__arrow" aria-hidden="true"><svg viewBox="0 0 20 20" focusable="false"><path d="M5 15 15 5M7 5h8v8"/></svg></span>
+            <span class="format-card__body">
+              <span class="format-card__name">Завтраки</span>
+              <span class="format-card__desc">Сэндвич и сырники</span>
+            </span>
+          </a>
+
+          <a class="format-card format-card--desserts" href="#menu" data-category="desserts">
+            <span class="format-card__num">15</span>
+            <span class="format-card__arrow" aria-hidden="true"><svg viewBox="0 0 20 20" focusable="false"><path d="M5 15 15 5M7 5h8v8"/></svg></span>
+            <span class="format-card__body">
+              <span class="format-card__name">Десерты</span>
+              <span class="format-card__desc">Печенье, пирожные, торты</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="label">02 / Меню</p>
+            <h2 id="menu-title">Всё меню <span>перед глазами</span></h2>
+          </div>
+          <p class="section-head__text">50 позиций в 9 категориях. Выбирайте вкладку — или начните с напитков, которые стоит попробовать.</p>
+        </div>
+
+        <div class="featured">
+          <article class="featured-card">
+            <div class="featured-card__img">
+              <img src="../assets/images/b-raf.jpg" width="1000" height="1500" alt="Раф в керамической чашке на блюдце" loading="lazy">
+            </div>
+            <div class="featured-card__body">
+              <div><span class="featured-card__tag">Рафы</span><h3>Раф</h3></div>
+              <span class="featured-card__price">250 ₽</span>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-card__img">
+              <img src="../assets/images/b-bumble.jpg" width="1000" height="1500" alt="Бамбл в высоком стакане с апельсином на тёмном фоне" loading="lazy">
+            </div>
+            <div class="featured-card__body">
+              <div><span class="featured-card__tag">Холодные</span><h3>Бамбл</h3></div>
+              <span class="featured-card__price">210 ₽</span>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-card__img">
+              <img src="../assets/images/b-frappe.jpg" width="1000" height="1500" alt="Фраппе с взбитыми сливками и карамелью" loading="lazy">
+            </div>
+            <div class="featured-card__body">
+              <div><span class="featured-card__tag">Холодные</span><h3>Фраппе</h3></div>
+              <span class="featured-card__price">210 ₽</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu-board" data-tabs>
+          <div class="menu-tabs" role="tablist" aria-label="Категории меню">
+            <button class="menu-tab is-active" type="button" role="tab" id="tab-black" aria-selected="true" aria-controls="panel-black" tabindex="0" data-category="black">Чёрный кофе<small>5</small></button>
+            <button class="menu-tab" type="button" role="tab" id="tab-milk" aria-selected="false" aria-controls="panel-milk" tabindex="-1" data-category="milk">С молоком<small>7</small></button>
+            <button class="menu-tab" type="button" role="tab" id="tab-raf" aria-selected="false" aria-controls="panel-raf" tabindex="-1" data-category="raf">Рафы<small>5</small></button>
+            <button class="menu-tab" type="button" role="tab" id="tab-nocoffee" aria-selected="false" aria-controls="panel-nocoffee" tabindex="-1" data-category="nocoffee">Не кофе<small>2</small></button>
+            <button class="menu-tab" type="button" role="tab" id="tab-cold" aria-selected="false" aria-controls="panel-cold" tabindex="-1" data-category="cold">Холодные<small>3</small></button>
+            <button class="menu-tab" type="button" role="tab" id="tab-breakfast" aria-selected="false" aria-controls="panel-breakfast" tabindex="-1" data-category="breakfast">Завтраки<small>2</small></button>
+            <button class="menu-tab" type="button" role="tab" id="tab-tea" aria-selected="false" aria-controls="panel-tea" tabindex="-1" data-category="tea">Чай<small>8</small></button>
+            <button class="menu-tab" type="button" role="tab" id="tab-author" aria-selected="false" aria-controls="panel-author" tabindex="-1" data-category="author">Авторский чай<small>3</small></button>
+            <button class="menu-tab" type="button" role="tab" id="tab-desserts" aria-selected="false" aria-controls="panel-desserts" tabindex="-1" data-category="desserts">Десерты<small>15</small></button>
+          </div>
+
+          <div class="menu-panels">
+            <section class="menu-panel is-active" id="panel-black" role="tabpanel" aria-labelledby="tab-black" tabindex="0" data-panel="black">
+              <header class="menu-panel__head">
+                <div><h3>Чёрный кофе</h3><p>Эспрессо, американо и всё, что бодрит.</p></div>
+                <span class="menu-panel__count">5 позиций</span>
+              </header>
+              <ul class="menu-list">
+                <li class="menu-item"><span class="menu-item__name">Эспрессо</span><span class="menu-item__price">150 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Двойной</span><span class="menu-item__price">180 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Лунго</span><span class="menu-item__price">150 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Ристретто</span><span class="menu-item__price">150 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Американо</span><span class="menu-item__price">150 ₽</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-panel" id="panel-milk" role="tabpanel" aria-labelledby="tab-milk" tabindex="0" data-panel="milk">
+              <header class="menu-panel__head">
+                <div><h3>С молоком</h3><p>Капучино, латте, флэт уайт и мокачино.</p></div>
+                <span class="menu-panel__count">7 позиций</span>
+              </header>
+              <ul class="menu-list">
+                <li class="menu-item"><span class="menu-item__name">Капучино</span><span class="menu-item__price">170 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Капучино Дабл</span><span class="menu-item__price">210 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Капучино XXL</span><span class="menu-item__price">230 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Латте</span><span class="menu-item__price">200 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Латте XXL</span><span class="menu-item__price">230 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Флэт уайт</span><span class="menu-item__price">200 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Мокачино</span><span class="menu-item__price">210 ₽</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-panel" id="panel-raf" role="tabpanel" aria-labelledby="tab-raf" tabindex="0" data-panel="raf">
+              <header class="menu-panel__head">
+                <div><h3>Рафы</h3><p>Классика и вкусовые вариации.</p></div>
+                <span class="menu-panel__count">5 позиций</span>
+              </header>
+              <ul class="menu-list">
+                <li class="menu-item"><span class="menu-item__name">Раф</span><span class="menu-item__price">250 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Ванильный раф</span><span class="menu-item__price">270 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Раф Irish</span><span class="menu-item__price">270 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Раф XXL</span><span class="menu-item__price">300 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Кокосовый раф</span><span class="menu-item__price">270 ₽</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-panel" id="panel-nocoffee" role="tabpanel" aria-labelledby="tab-nocoffee" tabindex="0" data-panel="nocoffee">
+              <header class="menu-panel__head">
+                <div><h3>Не кофе</h3><p>Какао и горячий шоколад.</p></div>
+                <span class="menu-panel__count">2 позиции</span>
+              </header>
+              <ul class="menu-list">
+                <li class="menu-item"><span class="menu-item__name">Какао</span><span class="menu-item__price">160 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Горячий шоколад</span><span class="menu-item__price">160 ₽</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-panel" id="panel-cold" role="tabpanel" aria-labelledby="tab-cold" tabindex="0" data-panel="cold">
+              <header class="menu-panel__head">
+                <div><h3>Холодные</h3><p>Бамбл, эспрессо-тоник и фраппе.</p></div>
+                <span class="menu-panel__count">3 позиции</span>
+              </header>
+              <ul class="menu-list">
+                <li class="menu-item"><span class="menu-item__name">Бамбл</span><span class="menu-item__price">210 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Эспрессо-тоник</span><span class="menu-item__price">200 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Фраппе</span><span class="menu-item__price">210 ₽</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-panel" id="panel-breakfast" role="tabpanel" aria-labelledby="tab-breakfast" tabindex="0" data-panel="breakfast">
+              <header class="menu-panel__head">
+                <div><h3>Завтраки</h3><p>Сэндвич и сырники.</p></div>
+                <span class="menu-panel__count">2 позиции</span>
+              </header>
+              <ul class="menu-list">
+                <li class="menu-item"><span class="menu-item__name">Сэндвич</span><span class="menu-item__price">250 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Сырники</span><span class="menu-item__price">140 ₽</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-panel" id="panel-tea" role="tabpanel" aria-labelledby="tab-tea" tabindex="0" data-panel="tea">
+              <header class="menu-panel__head">
+                <div><h3>Чай</h3><p>Классические сорта и пуэр.</p></div>
+                <span class="menu-panel__count">8 позиций</span>
+              </header>
+              <ul class="menu-list">
+                <li class="menu-item"><span class="menu-item__name">Эрл грей</span><span class="menu-item__price">140 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Ассам СТ</span><span class="menu-item__price">140 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Те гуаньинь</span><span class="menu-item__price">140 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Дворцовый пуэр</span><span class="menu-item__price">160 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">8 сокровищ Шаолиня</span><span class="menu-item__price">160 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Жасминовый</span><span class="menu-item__price">140 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Сенча</span><span class="menu-item__price">140 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Дарджилинг</span><span class="menu-item__price">160 ₽</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-panel" id="panel-author" role="tabpanel" aria-labelledby="tab-author" tabindex="0" data-panel="author">
+              <header class="menu-panel__head">
+                <div><h3>Авторский чай</h3><p>Три авторских купажа.</p></div>
+                <span class="menu-panel__count">3 позиции</span>
+              </header>
+              <ul class="menu-list">
+                <li class="menu-item"><span class="menu-item__name">Имбирный с лимоном и мёдом</span><span class="menu-item__price">170 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Золотая осень</span><span class="menu-item__price">170 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Шерше ля фам</span><span class="menu-item__price">170 ₽</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-panel" id="panel-desserts" role="tabpanel" aria-labelledby="tab-desserts" tabindex="0" data-panel="desserts">
+              <header class="menu-panel__head">
+                <div><h3>Десерты</h3><p>Печенье, пирожные и торты.</p></div>
+                <span class="menu-panel__count">15 позиций</span>
+              </header>
+              <ul class="menu-list">
+                <li class="menu-item"><span class="menu-item__name">Наполеон</span><span class="menu-item__price">200 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Медовик</span><span class="menu-item__price">180 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Чизкейк</span><span class="menu-item__price">210 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Птичье молоко</span><span class="menu-item__price">190 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Картошка</span><span class="menu-item__price">120 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Эстерхази</span><span class="menu-item__price">230 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Апельсиновый трайфл</span><span class="menu-item__price">230 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Красный бархат</span><span class="menu-item__price">230 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Тирамису</span><span class="menu-item__price">230 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">3 шоколада</span><span class="menu-item__price">240 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Меренговый рулет</span><span class="menu-item__price">180 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Бельгийский шоколад в ассортименте</span><span class="menu-item__price">400 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Овсяные печеньки</span><span class="menu-item__price">70 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Шоколадно-ореховые печеньки</span><span class="menu-item__price">70 ₽</span></li>
+                <li class="menu-item"><span class="menu-item__name">Конфеты</span><span class="menu-item__price">70 ₽</span></li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="menu-board__note">Цены указаны в рублях. Состав и наличие уточняйте у сотрудников кофейни.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="locations section" id="locations" aria-labelledby="locations-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="label">03 / Кофейни</p>
+            <h2 id="locations-title">Две точки — <span>один город</span></h2>
+          </div>
+          <p class="section-head__text">Обе кофейни на одной карте. Нажмите на метку, чтобы увидеть адрес, часы работы и телефон.</p>
+        </div>
+
+        <div class="map-shell">
+          <div id="map" class="map" role="region" aria-label="Карта двух кофеен Cofferia в Ростове-на-Дону"></div>
+          <div class="map-fallback" hidden>
+            <strong>Карта временно недоступна</strong>
+            <p>Адреса, часы работы и телефоны обеих кофеен указаны в карточках ниже.</p>
+          </div>
+        </div>
+        <p class="map-note">Карта интерактивная: нажмите на метку, чтобы открыть детали. Масштаб — кнопками «+» и «−».</p>
+
+        <div class="locations__grid">
+          <article class="location-card">
+            <div class="location-card__top">
+              <span class="location-card__num">01</span>
+              <span class="location-card__tag">Университетский</span>
+            </div>
+            <h3>Университетский переулок, 123</h3>
+            <p class="location-card__city">Ростов-на-Дону</p>
+            <dl class="hours">
+              <div><dt>Пн–Пт</dt><dd>08:00–20:00</dd></div>
+              <div><dt>Сб–Вс</dt><dd>09:00–19:00</dd></div>
+            </dl>
+            <div class="location-card__actions">
+              <a class="location-card__phone" href="tel:+79525644400">+7 952 564 44 00</a>
+              <a class="btn btn--line btn--small" href="https://yandex.ru/maps/?rtext=~47.231044,39.724983&amp;rtt=auto" target="_blank" rel="noopener">Маршрут
+                <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 15 15 5M7 5h8v8"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="location-card">
+            <div class="location-card__top">
+              <span class="location-card__num">02</span>
+              <span class="location-card__tag location-card__tag--muted">Мечникова</span>
+            </div>
+            <h3>улица Мечникова, 128</h3>
+            <p class="location-card__city">Ростов-на-Дону</p>
+            <dl class="hours">
+              <div><dt>Пн–Пт</dt><dd>08:00–20:00</dd></div>
+              <div><dt>Сб–Вс</dt><dd>09:00–20:00</dd></div>
+            </dl>
+            <div class="location-card__actions">
+              <a class="location-card__phone" href="tel:+79515068400">+7 951 506 84 00</a>
+              <a class="btn btn--line btn--small" href="https://yandex.ru/maps/?rtext=~47.237966,39.696507&amp;rtt=auto" target="_blank" rel="noopener">Маршрут
+                <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 15 15 5M7 5h8v8"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta__card">
+          <div class="cta__copy">
+            <p class="label label--dark">04 / Заходите</p>
+            <h2 id="cta-title">Кофе уже <span>ждёт.</span></h2>
+            <p class="cta__text">Загляните в ближайшую Cofferia — меню, адреса и телефоны есть на этой странице.</p>
+            <div class="cta__actions">
+              <a class="btn btn--dark" href="#menu">Смотреть меню</a>
+              <a class="btn btn--dark-line" href="tel:+79525644400">Позвонить</a>
+            </div>
+          </div>
+          <div class="cta__image">
+            <img src="../assets/images/b-cheesecake.jpg" width="1000" height="1500" alt="Чизкейк с ягодами на тёмной тарелке" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a class="logo" href="#top" aria-label="Cofferia — наверх">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" focusable="false">
+              <rect width="36" height="36" rx="10" fill="#f2a43a"/>
+              <path d="M23.5 12.5a8 8 0 1 0 0 11" fill="none" stroke="#0f0d0b" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="logo__text">Cofferia</span>
+        </a>
+
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="#formats">Форматы</a>
+          <a href="#menu">Меню</a>
+          <a href="#locations">Кофейни</a>
+        </nav>
+
+        <div class="footer__contacts">
+          <a href="tel:+79525644400">+7 952 564 44 00</a>
+          <a href="tel:+79515068400">+7 951 506 84 00</a>
+          <span>Ростов-на-Дону</span>
+        </div>
+      </div>
+
+      <div class="footer__word" aria-hidden="true">COFFERIA</div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Cofferia</span>
+        <span>Ростов-на-Дону</span>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU"></script>
+  <script src="app.js"></script>
+</body>
+</html>
