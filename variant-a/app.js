@@ -46,6 +46,7 @@
   doc.querySelectorAll('[data-tabs]').forEach((root) => {
     const tabs = Array.from(root.querySelectorAll('[role="tab"]'));
     const panels = Array.from(root.querySelectorAll('[role="tabpanel"]'));
+    const select = root.querySelector('[data-menu-select]');
     if (!tabs.length) return;
 
     const activate = (tab, focusTab = false) => {
@@ -62,10 +63,18 @@
         panel.classList.toggle('is-active', selected);
       });
 
+      if (select) select.value = tab.dataset.category;
       if (focusTab) tab.focus();
     };
 
     root.classList.add('tabs-ready');
+
+    if (select) {
+      select.addEventListener('change', () => {
+        const tab = tabs.find((item) => item.dataset.category === select.value);
+        if (tab) activate(tab);
+      });
+    }
 
     tabs.forEach((tab, index) => {
       tab.addEventListener('click', () => activate(tab));
@@ -85,9 +94,9 @@
       });
     });
 
-    // На узких экранах вкладки горизонтальные: открываем короткую категорию, чтобы активная вкладка была видна сразу.
+    // На узких экранах вместо вкладок выпадающий список: открываем короткую категорию по умолчанию.
     const compactDefault = root.dataset.defaultCompact;
-    const compactTab = window.matchMedia('(max-width: 1100px)').matches && compactDefault
+    const compactTab = window.matchMedia('(max-width: 1280px)').matches && compactDefault
       ? tabs.find((tab) => tab.dataset.category === compactDefault)
       : null;
     const initial = compactTab || tabs.find((tab) => tab.getAttribute('aria-selected') === 'true') || tabs[0];

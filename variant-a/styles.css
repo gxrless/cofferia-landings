@@ -846,68 +846,76 @@ h1 em {
 }
 
 .menu__layout {
-  display: grid;
-  grid-template-columns: 340px minmax(0, 1fr);
-  gap: clamp(28px, 4vw, 64px);
-  align-items: start;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(24px, 3vw, 36px);
+  min-width: 0;
 }
 
 .menu__intro {
-  position: sticky;
-  top: 104px;
+  min-width: 0;
 }
 
-.menu__intro .eyebrow {
+.menu__top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 24px;
+}
+
+.menu__top .eyebrow {
   margin-bottom: 16px;
 }
 
 .menu__lead {
-  margin: 20px 0 28px;
-  font-size: 0.96rem;
+  flex: 0 1 390px;
+  margin: 0 0 6px;
+  font-size: 0.98rem;
   line-height: 1.7;
   color: var(--muted);
 }
 
-.menu__tabs {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px;
+.menu__controls {
   min-width: 0;
-  max-width: 100%;
+}
+
+.menu__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .menu-tab {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  width: 100%;
-  min-width: 0;
-  min-height: 44px;
-  padding: 12px 14px;
-  border: 0;
-  border-radius: 14px;
+  gap: 7px;
+  flex: 0 0 auto;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
   background: transparent;
   color: var(--ink);
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 600;
   line-height: 1.3;
-  text-align: left;
+  white-space: nowrap;
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .menu-tab small {
-  display: grid;
+  display: inline-grid;
   place-items: center;
   flex: none;
-  min-width: 28px;
-  height: 24px;
+  min-width: 24px;
+  height: 21px;
   padding: 0 6px;
   border-radius: 999px;
   background: rgba(42, 27, 20, 0.07);
   color: var(--muted);
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 700;
   line-height: 1;
   font-variant-numeric: tabular-nums;
@@ -915,10 +923,12 @@ h1 em {
 }
 
 .menu-tab:hover:not(.is-active) {
-  background: rgba(42, 27, 20, 0.06);
+  border-color: rgba(42, 27, 20, 0.35);
+  background: rgba(42, 27, 20, 0.05);
 }
 
 .menu-tab.is-active {
+  border-color: var(--ink);
   background: var(--ink);
   color: var(--paper);
 }
@@ -929,11 +939,47 @@ h1 em {
 }
 
 .menu__hint {
-  max-width: 260px;
-  margin-top: 20px;
-  font-size: 0.76rem;
+  margin-top: 14px;
+  font-size: 0.78rem;
   line-height: 1.55;
   color: var(--muted);
+}
+
+.menu__select {
+  position: relative;
+  display: none;
+}
+
+.menu-select__control {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  min-height: 54px;
+  padding: 0 52px 0 20px;
+  border: 1px solid rgba(42, 27, 20, 0.2);
+  border-radius: 16px;
+  background: var(--card);
+  color: var(--ink);
+  font: 600 1rem / 1.2 var(--font-body);
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.menu-select__control:hover {
+  border-color: rgba(42, 27, 20, 0.45);
+}
+
+.menu__select::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 22px;
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
 }
 
 .menu__panels {
@@ -1041,6 +1087,9 @@ h1 em {
 
 .location-card {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   overflow: hidden;
   padding: clamp(24px, 3vw, 36px);
   border: 1px solid rgba(42, 27, 20, 0.08);
@@ -1066,6 +1115,10 @@ h1 em {
 }
 
 .location-card__tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 160px;
   padding: 5px 12px;
   border: 1px solid rgba(184, 92, 46, 0.25);
   border-radius: 999px;
@@ -1075,6 +1128,7 @@ h1 em {
   font-weight: 700;
   line-height: 1.3;
   letter-spacing: 0.14em;
+  text-align: center;
   text-transform: uppercase;
 }
 
@@ -1085,6 +1139,7 @@ h1 em {
 }
 
 .location-card h3 {
+  min-height: 2.3em;
   margin-bottom: 6px;
   font-family: var(--font-display);
   font-size: clamp(1.5rem, 2.2vw, 2.05rem);
@@ -1132,6 +1187,7 @@ h1 em {
   align-items: center;
   justify-content: space-between;
   gap: 14px 20px;
+  margin-top: auto;
 }
 
 .location-card__phone {
@@ -1382,59 +1438,35 @@ h1 em {
 
 /* ---------- Responsive ---------- */
 
-@media (max-width: 1100px) {
-  .menu__layout {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 28px;
-  }
-
-  .menu__intro {
-    position: static;
-    min-width: 0;
-  }
-
-  .menu-panel {
-    min-height: 0;
-  }
-
-  .menu__lead {
-    max-width: 620px;
+@media (max-width: 1280px) {
+  .menu__top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
     margin-bottom: 20px;
   }
 
-  .menu__tabs {
-    display: flex;
-    flex-direction: row;
-    gap: 8px;
-    width: auto;
-    margin: 0 -4px;
-    padding: 4px 4px 10px;
-    overflow-x: auto;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
+  .menu__lead {
+    flex: none;
+    max-width: 620px;
+    margin: 0;
   }
 
-  .menu__tabs::-webkit-scrollbar {
+  .menu__tabs {
     display: none;
   }
 
-  .menu-tab {
-    flex: 0 0 auto;
-    width: auto;
-    gap: 8px;
-    padding: 10px 16px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-  }
-
-  .menu-tab.is-active {
-    border-color: var(--ink);
+  .menu__select {
+    display: block;
+    max-width: 420px;
   }
 
   .menu__hint {
     display: none;
   }
+}
 
+@media (max-width: 1100px) {
   .picks__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     row-gap: 36px;
